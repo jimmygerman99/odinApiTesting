@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="src/styles.css">
+
+</head>
+<body>
+    <form id="weatherForm">
+        <label>Enter a city</label>
+        <input id="cityInput"/>
+        <button type="submit" id="weatherSub">
+            Search Weather
+        </button>
+    </form>
+    <div class="weatherInfo">
+        <!-- EMPTY -->
+        <section data-view="empty">
+            <p class="muted">No city selected yet.</p>
+          </section>
+      
+          <!-- LOADING -->
+          <section data-view="loading" class="loading" role="status" aria-live="polite">
+            <div class="spinner"></div>
+            <p>Loading…</p>
+          </section>
+      
+          <!-- READY -->
+          <section data-view="ready">
+            <h2 id="location">Location</h2>
+            <p id="lat">Lattitude</p>
+            <p id="now">Now: —</p>
+            <p id="tomorrow">Tomorrow: —</p>
+          </section>
+      
+        </div>
+       
+    
+    <script type="module" src="src/main.js" ></script>
+</body>
+</html>
